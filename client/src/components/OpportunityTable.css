@@ -1,0 +1,107 @@
+.table-container {
+  overflow-x: auto;
+}
+
+.opportunity-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.opportunity-table thead {
+  background: #0f0f0f;
+}
+
+.opportunity-table th {
+  padding: 15px;
+  text-align: left;
+  color: #888;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border-bottom: 2px solid #2a2a2a;
+}
+
+.opportunity-table td {
+  padding: 15px;
+  border-bottom: 1px solid #2a2a2a;
+  color: #e0e0e0;
+}
+
+.opportunity-table tbody tr:hover {
+  background: #1f1f1f;
+}
+
+.skin-cell {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.skin-image {
+  width: 40px;
+  height: 40px;
+  border-radius: 4px;
+  object-fit: cover;
+}
+
+.skin-name {
+  font-weight: 500;
+  color: #fff;
+}
+
+.spread-value {
+  font-weight: 700;
+  font-size: 16px;
+}
+
+.profit-cell {
+  color: #4CAF50;
+  font-weight: 600;
+}
+
+.date-cell {
+  color: #888;
+  font-size: 13px;
+}
+
+.badge {
+  display: inline-block;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.badge-green {
+  background: rgba(76, 175, 80, 0.2);
+  color: #4CAF50;
+}
+
+.badge-blue {
+  background: rgba(33, 150, 243, 0.2);
+  color: #2196F3;
+}
+
+.btn-link {
+  color: #4CAF50;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.btn-link:hover {
+  color: #45a049;
+  text-decoration: underline;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 60px 20px;
+  color: #888;
+}
+
+.empty-state p {
+  font-size: 16px;
+}
+
